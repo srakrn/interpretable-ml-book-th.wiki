@@ -1,11 +1,11 @@
 # A 
-* Activation function: ฟังก์ชันกระตุ้น
+* Activation function: ฟังก์ชันแอกทิเวชัน
 * Annotation: การกำกับข้อมูล
 
 # B 
-* Backpropagation: การแพร่ย้อนกลับ
-* Backpropagation learning: การเรียนรู้ด้วยวิธีแพร่ย้อนกลับ
-* Bias: อคติ
+* Backpropagation: แบกพรอพาเกชัน
+* Backpropagation learning: การเรียนรู้ด้วยวิธีแบกพรอพาเกชัน
+* Bias: ไบแอส
 
 # C 
 * Convolution Neural Network: โครงข่ายประสาทเทียมสังวัฒนาการ
@@ -15,30 +15,34 @@
 * Deep Learning: การเรียนรู้เชิงลึก
 
 # G 
-* Gated Recurrent Unit: หน่วยเวียนเกิดแบบมีประตูสัญญาณ
+* Gated Recurrent Unit / GRU: จีอาร์ยู
 
-# L 
-* LSTM: ความจำระยะสั้นแบบระยะยาว
+# I
+* Interpretable: แปลความได้
+    * Interpretable Machine Learning Model: แบบจำลองจักรกลเรียนรู้แปลความได้
+    * Interpretability: การแปลความได้
+
+# L
+* LIME: ไลม์
+* Long-Short Term Memory / LSTM: แอลเอสทีเอ็ม
 
 # M 
-* Machine Learning: การเรียนรู้ของเครื่อง
+* Machine Learning: จักรกลเรียนรู้
 * Multi-layer Perceptron: เปอร์เซปตรอนแบบหลายชั้น
 
 # N 
-* Naive Bayes: เบยส์แบบไร้เดียงสา
+* Naive Bayes: นาอีฟเบยส์
 * Neural Network: โครงข่ายประสาทเทียม
-* No Free Lunch Theorem: ทฤษฎีบทไม่มีข้าวกลางวันฟรี
+* No Free Lunch Theorem: ทฤษฎีบทโนฟรีลันช์
 
 # R 
-* Random Forest: ป่าสุ่ม
+* Random Forest: แรนดอมฟอเรสต์
 * Recurrent Neural Network: โครงข่ายประสาทเทียมเวียนซ้ำ
 * Regression: การถดถอย
 
-# S 
-* Support Vector Machine: เครื่องเวกเตอร์ค้ำยัน
-
-# T 
-* Tripet Loss: ฟังก์ชันสูญเสียแฝดสาม
+# S
+* Supervised Learning: การเรียนรู้แบบถูกกำกับ
+* Support Vector Machine: เอสวีเอ็ม
 
 # U 
 * Universal Approximation Theorem: ทฤษฎีการประมาณครอบจักรวาล
