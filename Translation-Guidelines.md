@@ -1,1 +1,13 @@
-**Placeholder page for translation guideline**
+เอกสารหน้านี้รวบรวมข้อแนะนำในการแปลหนังสือ ซึ่งรวมถึงข้อกำหนดทางไวยากรณ์ คำแนะนำในการแปล และรายละเอียดอื่นๆ
+
+# ข้อกำหนดทางไวยากรณ์
+
+ให้ใช้วิธีการเว้นวรรคและการเขียนเครื่องหมายวรรคตอน[ของ Blognone](https://www.blognone.com/writing_guideline)
+
+# อภิธานศัพท์
+
+ใช้ตามหน้า [Glossary](https://github.com/srakrn/interpretable-ml-book-th/wiki/Glossary)
+
+# การพิสูจน์อักษร
+
+แนะนำให้ใช้บริการของ[อักษร](https://aksorn.org/)
