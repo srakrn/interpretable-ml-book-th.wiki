@@ -1,1 +1,1 @@
-Welcome to the interpretable-ml-book-th wiki!
+ยินดีต้อนรับสู่หน้าวิกิของโครงการ หากคุณมาที่นี่ คุณอาจจะอยากอ่าน[เอกสารแนวทางการแปล](https://github.com/srakrn/interpretable-ml-book-th/wiki/Translation-Guidelines)
